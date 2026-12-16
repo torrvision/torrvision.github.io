@@ -15,8 +15,13 @@ permalink: "/people/"
   <ul class="tvg-people">
     {% include member.html name="Philip H.S. Torr" role="Professor, FREng, FRS" photo="/images/people/Phil.jpg" website="http://www.robots.ox.ac.uk/~phst/" email="mailto:philip.torr@eng.ox.ac.uk" %}
     {% include member.html name="Dr. Adel Bibi" role="Senior Researcher" photo="/images/people/AdelBibi.png" website="https://www.adelbibi.com/" email="mailto:adel.bibi@eng.ox.ac.uk" %}
-    {% include member.html name="Cassandra Warren" role="Group Administrator" %}
-    {% include member.html name="Katie Bourke" role="Programme Manager" email="mailto:katie.bourke@eng.ox.ac.uk" %}
+  </ul>
+</section>
+
+<section class="tvg-peoplegroup">
+  <div class="tvg-group-head"><h2>Programme Manager</h2></div>
+  <ul class="tvg-people">
+    {% include member.html name="Katie Bourke" email="mailto:katie.bourke@eng.ox.ac.uk" %}
   </ul>
 </section>
 
