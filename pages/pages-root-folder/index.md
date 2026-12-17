@@ -176,7 +176,7 @@ homepage: true
           Group at Oxford Brookes University), now in the Department of Engineering Science at the
           University of Oxford, was formed in 2005 and moved to the University of Oxford in 2013.
           It is led by Professor Philip Torr, FREng, FRS, who was made a Turing AI World-Leading
-          Researcher Fellow in 2021.
+          Researcher Fellow in 2021, and <a href="https://www.adelbibi.com/" target="_blank" rel="noopener">Dr. Adel Bibi</a>.
         </p>
         <p>
           The group has won major awards at most of the top machine learning and computer vision
